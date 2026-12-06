@@ -1,0 +1,117 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    
+    --color-terracotta-50: #fcfaf7;
+    --color-terracotta-100: #f7f1eb;
+    --color-terracotta-200: #ebdcd1;
+    --color-terracotta-300: #dabeb0;
+    --color-terracotta-400: #c69b85;
+    --color-terracotta-500: #9b6b56;
+    --color-terracotta-600: #8c5e4a;
+    --color-terracotta-700: #744b3a;
+    --color-terracotta-800: #5e3d30;
+    --color-terracotta-900: #4e342a;
+    
+    --color-cream-50: #fcfcfb;
+    --color-cream-100: #faf8f5;
+    --color-cream-200: #f3efe6;
+    --color-cream-300: #e8e1d3;
+    --color-cream-400: #d6ccba;
+    --color-cream-500: #bab09b;
+}
+
+body {
+    background-color: var(--color-cream-100);
+    color: #2a2a2a;
+    font-family: var(--font-sans);
+}
+
+.font-serif-elegant {
+    font-family: var(--font-serif);
+}
+
+/* =========================================
+   UI/UX ANIMATIONS & MICRO-INTERACTIONS
+   ========================================= */
+
+/* 1. Hero Reveal Text Animation */
+@keyframes revealUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reveal-word {
+    display: inline-block;
+    opacity: 0;
+    animation: revealUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* 2. Scroll Triggered Fade-In */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.scroll-reveal.in-view {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* Staggering for lists */
+.scroll-reveal.delay-100 { transition-delay: 100ms; }
+.scroll-reveal.delay-200 { transition-delay: 200ms; }
+.scroll-reveal.delay-300 { transition-delay: 300ms; }
+
+/* 3. Ripple/Pulse CTA */
+@keyframes pulseRing {
+    0% {
+        box-shadow: 0 0 0 0 rgba(155, 107, 86, 0.7); /* terracotta-500 */
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(155, 107, 86, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(155, 107, 86, 0);
+    }
+}
+.btn-pulse {
+    animation: pulseRing 2.5s infinite cubic-bezier(0.66, 0, 0, 1);
+}
+
+/* 4. Fabric Cursor Trail */
+.fabric-trail {
+    position: fixed;
+    pointer-events: none;
+    background: linear-gradient(135deg, rgba(235, 220, 209, 0.6), rgba(218, 190, 176, 0.2));
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+    filter: blur(8px);
+    z-index: 40;
+    transform: translate(-50%, -50%) scale(1);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+.fabric-trail.fade {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(2.5) rotate(45deg);
+}
+
+/* 5. Fly to Cart Animation */
+.fly-to-cart {
+    position: fixed;
+    z-index: 100;
+    pointer-events: none;
+    transition: all 0.6s cubic-bezier(0.2, 1, 0.3, 1);
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    opacity: 0.8;
+}

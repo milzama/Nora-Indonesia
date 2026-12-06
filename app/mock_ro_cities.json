@@ -1,0 +1,139 @@
+{
+    "rajaongkir": {
+        "results": [
+            {
+                "province_id": "1",
+                "province": "DKI Jakarta",
+                "city_id": "100",
+                "city_name": "Jakarta Selatan",
+                "postal_code": "12110"
+            },
+            {
+                "province_id": "1",
+                "province": "DKI Jakarta",
+                "city_id": "101",
+                "city_name": "Jakarta Pusat",
+                "postal_code": "10110"
+            },
+            {
+                "province_id": "2",
+                "province": "Jawa Barat",
+                "city_id": "200",
+                "city_name": "Bandung",
+                "postal_code": "40111"
+            },
+            {
+                "province_id": "2",
+                "province": "Jawa Barat",
+                "city_id": "201",
+                "city_name": "Bekasi",
+                "postal_code": "17111"
+            },
+            {
+                "province_id": "3",
+                "province": "Jawa Tengah",
+                "city_id": "300",
+                "city_name": "Semarang",
+                "postal_code": "50111"
+            },
+            {
+                "province_id": "3",
+                "province": "Jawa Tengah",
+                "city_id": "301",
+                "city_name": "Surakarta (Solo)",
+                "postal_code": "57111"
+            },
+            {
+                "province_id": "4",
+                "province": "DI Yogyakarta",
+                "city_id": "400",
+                "city_name": "Yogyakarta",
+                "postal_code": "55111"
+            },
+            {
+                "province_id": "5",
+                "province": "Jawa Timur",
+                "city_id": "500",
+                "city_name": "Surabaya",
+                "postal_code": "60111"
+            },
+            {
+                "province_id": "5",
+                "province": "Jawa Timur",
+                "city_id": "501",
+                "city_name": "Malang",
+                "postal_code": "65111"
+            },
+            {
+                "province_id": "6",
+                "province": "Banten",
+                "city_id": "600",
+                "city_name": "Tangerang",
+                "postal_code": "15111"
+            },
+            {
+                "province_id": "6",
+                "province": "Banten",
+                "city_id": "601",
+                "city_name": "Tangerang Selatan",
+                "postal_code": "15411"
+            },
+            {
+                "province_id": "7",
+                "province": "Sumatera Utara",
+                "city_id": "700",
+                "city_name": "Medan",
+                "postal_code": "20111"
+            },
+            {
+                "province_id": "8",
+                "province": "Sumatera Barat",
+                "city_id": "800",
+                "city_name": "Padang",
+                "postal_code": "25111"
+            },
+            {
+                "province_id": "9",
+                "province": "Riau",
+                "city_id": "900",
+                "city_name": "Pekanbaru",
+                "postal_code": "28111"
+            },
+            {
+                "province_id": "10",
+                "province": "Sumatera Selatan",
+                "city_id": "1000",
+                "city_name": "Palembang",
+                "postal_code": "30111"
+            },
+            {
+                "province_id": "11",
+                "province": "Bali",
+                "city_id": "1100",
+                "city_name": "Denpasar",
+                "postal_code": "80111"
+            },
+            {
+                "province_id": "12",
+                "province": "Sulawesi Selatan",
+                "city_id": "1200",
+                "city_name": "Makassar",
+                "postal_code": "90111"
+            },
+            {
+                "province_id": "13",
+                "province": "Kalimantan Timur",
+                "city_id": "1300",
+                "city_name": "Balikpapan",
+                "postal_code": "76111"
+            },
+            {
+                "province_id": "13",
+                "province": "Kalimantan Timur",
+                "city_id": "1301",
+                "city_name": "Samarinda",
+                "postal_code": "75111"
+            }
+        ]
+    }
+}
