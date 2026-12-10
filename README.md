@@ -32,5 +32,3 @@ To deliver a complete online shopping experience for **Nora Indonesia**—combin
 - **Database**: MySQL / SQLite
 - **Frontend**: Blade, Tailwind CSS v4, Vite
 - **External Integrations**: Cashi.id (QRIS / E-Wallet & Webhook), Biteship API (Area Search & Shipping Rates), Midtrans PHP SDK (included in dependencies), Laravel Mail
-
-## Local Setup
